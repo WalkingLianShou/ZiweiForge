@@ -338,7 +338,7 @@ def _build(
     palaces: List[Palace] = []
     for i, name in enumerate(PALACE_NAMES):
         branch = (ming - i) % 12
-        gan = (yin_gan + (branch - YIN)) % 10
+        gan = (yin_gan + (branch - YIN) % 12) % 10
         palaces.append(Palace(i, name, branch, gan))
 
     # 4. 五行局 ------------------------------------------------------------
